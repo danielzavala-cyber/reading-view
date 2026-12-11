@@ -1,6 +1,6 @@
 # Reading View
 
-Reading View gives you a small panel for changing a page’s colors and text size. You can try a setting on one page or save it for that site.
+Reading View gives you a small panel for changing colors and text size across websites in Chrome. You can try a setting on one page or save it for that site.
 
 [Set up Reading View in Chrome](https://danielzavala-cyber.github.io/reading-view/)
 
