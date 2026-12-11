@@ -6,6 +6,10 @@ Reading View gives you a small panel for changing colors and text size across we
 
 The setup page guides you through adding Tampermonkey, allowing user scripts and installing Reading View. Once installed, open or refresh a normal web page and choose **Reading view**. To change automatic updates, open Tampermonkey’s Dashboard and check **Settings**.
 
+## Standalone Chrome extension
+
+[Download Reading-View-Chrome.zip](https://danielzavala-cyber.github.io/reading-view/Reading-View-Chrome.zip) for a local installation where your browser allows it. Extract the ZIP to a folder you can keep. In Chrome, open `chrome://extensions`, turn on **Developer mode**, choose **Load unpacked**, and select the folder containing `manifest.json`. Refresh a website to see **Reading view**. The standalone extension receives updates manually.
+
 ## Publish an update
 
 1. Edit and test `Reading-View.user.js`.
