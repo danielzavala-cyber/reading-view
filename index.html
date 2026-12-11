@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Set up Reading View</title>
+<link rel="stylesheet" href="./setup.css">
+</head>
+<body>
+<main>
+  <header><span aria-hidden="true" class="mark">Aa</span>Reading View</header>
+  <article>
+    <p id="progress" class="progress">Step 1 of 3</p>
+    <h1 id="heading" tabindex="-1">Add Tampermonkey</h1>
+    <section id="extension">
+      <p>Open the Chrome Web Store. Select <strong>Add to Chrome</strong>, then <strong>Add extension</strong>. Return to this tab when you're done.</p>
+      <a class="action" id="store-link" href="https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo" target="_blank" rel="noopener noreferrer">Open Chrome Web Store</a>
+      <button type="button" class="link" id="has-extension">I already have Tampermonkey</button>
+    </section>
+    <section id="permission" hidden>
+      <p>Copy the settings address below, paste it into a new Chrome tab, and press <strong>Enter</strong>. Turn on <strong>Allow User Scripts</strong>, then come back here.</p>
+      <label for="address">Tampermonkey settings address</label>
+      <input id="address" readonly spellcheck="false" value="chrome://extensions/?id=dhdgffkkebhmkfjojejmpbldmpobfkfo">
+      <button type="button" class="action" id="copy">Copy settings address</button>
+      <button type="button" class="link" id="allowed">Continue to Reading View</button>
+      <details><summary>Find it from the Chrome menu</summary><p>Open Chrome's <strong>Extensions</strong> menu (the puzzle piece). Beside Tampermonkey, open its menu and choose <strong>Manage extension</strong>.</p></details>
+    </section>
+    <section id="script" hidden>
+      <p>Choose <strong>Install</strong> in the Tampermonkey tab that opens. Return here to check that Reading View is running.</p>
+      <a class="action" id="install-link" href="./Reading-View.user.js" target="_blank" rel="noopener">Install Reading View</a>
+    </section>
+    <section id="verify" hidden>
+      <p>After you approve <strong>Install</strong>, this page checks for the Reading View button. You can check again below.</p>
+      <button type="button" class="action" id="reload">Reload and check</button>
+      <button type="button" class="link" id="retry">Open the install step again</button>
+      <details><summary>Still waiting?</summary><p>Use the same Chrome profile for every step. In Tampermonkey's extension settings, check that <strong>Allow User Scripts</strong> is on. If your organization blocks the setting, contact your IT team.</p></details>
+    </section>
+    <section id="ready" hidden>
+      <p>Reading View is running in this Chrome profile. Open or refresh your course page and choose <strong>Reading view</strong> to adjust its colors and text size.</p>
+      <button type="button" class="action" id="try">Try Reading View here</button>
+      <details><summary>Get future updates automatically</summary><p>In the Tampermonkey dashboard, open <strong>Settings</strong>. Under script updates, enable periodic checks and <strong>Automatic installation</strong>. Future Reading View releases use this same address.</p></details>
+    </section>
+    <button type="button" class="link" id="back" hidden>Back</button>
+    <p id="notice" role="status"></p>
+    <noscript><p>Open this page in Chrome with JavaScript enabled to continue setup.</p></noscript>
+  </article>
+</main>
+<script src="./setup.js"></script>
+</body>
+</html>
